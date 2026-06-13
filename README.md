@@ -146,12 +146,6 @@ new_passenger = [[1, 1, 25, 0, 0, 100.0, 0]]
 
 ## 👤 Author
 
-**Your Name**
-📍 Kolkata, India
+**Sania Aftab**
+📍 Odisha, India
 🎓 Aspiring Data Analyst | Python • SQL • Machine Learning
-
----
-
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
